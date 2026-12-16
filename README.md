@@ -1,17 +1,25 @@
 # clases-capacitacion
-Material de las sesiones sabatinas de programación competitiva que imparto como colíder de capacitación en el Club de IA de la UAM Azcapotzalco.
 
-```markdown
-# Clases de capacitación — Club de IA, UAM Azcapotzalco
+Material de las sesiones de capacitación en programación competitiva del Club de IA de la UAM Azcapotzalco: teoría, ejemplos, ejercicios y soluciones.
 
-Material de las sesiones sabatinas de programación competitiva que imparto como colíder de la rama de capacitación del Club de Inteligencia Artificial de la UAM Azcapotzalco.
+**Autor:** Juan Manuel Torres Sanchez, colíder de capacitación del Club de IA UAM Azcapotzalco y estudiante del IPN.
 
 ## Sesiones
 
-- Búsqueda lineal y búsqueda binaria
-- STL en C++
+| # | Tema | Fecha |
+|---|---|---|
+| 1 | [Fuerza bruta](sesion-01-fuerza-bruta/) | |
+| 2 | [Búsqueda lineal y binaria](sesion-02-busqueda-binaria/) | |
+| 3 | [Análisis de complejidad](sesion-03-analisis-de-complejidad/) | 7 nov 2026 |
+| 4 | [Tipos de datos, overflow, casting y precisión](sesion-04-tipos-de-datos/) | 14 nov 2026 |
+| 5 | [Two Pointers](sesion-05-two-pointers/) | 12 dic 2026 |
 
-## Estructura
+## Lenguajes
 
-Cada carpeta trae la explicación del tema, ejemplos en código y ejercicios para practicar.
+C++ y Python.
+
+## Cómo compilar
+
+```bash
+g++ -std=c++17 -O2 archivo.cpp -o programa && ./programa
 ```
