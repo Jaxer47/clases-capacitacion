@@ -16,7 +16,7 @@ Material de las sesiones de capacitación en programación competitiva del Club 
 
 ## Lenguajes
 
-C++ y Python.
+C
 
 ## Cómo compilar
 
